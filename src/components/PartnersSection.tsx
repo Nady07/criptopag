@@ -1,21 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 
 const Allies = [
-  { name: "aeternam", logo: "../sponsors/aeternam.png" },
-  { name: "airtm", logo: "../sponsors/airtm.png" },
   { name: "MUGBoOficial", logo: "../sponsors/MUGBoHorizontalOficial1.png" },
-  { name: "avalanche", logo: "../sponsors/avalanche.png" },
-  { name: "beuncripto", logo: "../sponsors/beuncripto.png" },
-  { name: "bigget", logo: "../sponsors//bigget.png" },
-  { name: "binance_bo2", logo: "../sponsors/binance_bo2.png" },
-  { name: "bitcoin_bo", logo: "../sponsors/bitcoin_bo.png" },
-  { name: "bitmart", logo: "../sponsors/bitmart.png" },
-  { name: "bitpoint", logo: "../sponsors/bitpoint.png" },
-  { name: "Buidlers", logo: "../sponsors/Buidlers.png" },
-  { name: "bybit", logo: "../sponsors/bybit.png" },
-  { name: "bytget", logo: "../sponsors/bytget.png" },
-  { name: "cointelegraph", logo: "../sponsors/cointelegraph.png" },
-  { name: "comunidadCripto_bo", logo: "../sponsors/comunidadCripto_bo.png" },
   { name: "meru", logo: "../sponsors/meru.png" },
 ];
 
