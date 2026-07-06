@@ -146,9 +146,7 @@ Si quieres mejorar el proyecto:
 
 ## 🔹 Contacto
 
-- **Desarrollador:** Luishiño Pericena  
-- **Correo:** tuemail@dominio.com  
-- **Repositorio:** [https://github.com/Pericena/criptoconferencia](https://github.com/Pericena/criptoconferencia)
+- **Desarrollador:**  nadia carvajal - luishiño pericena
 
 ---
 
